@@ -1,0 +1,127 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #0f0f12;
+  color: #e8e8ed;
+}
+
+.app {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+}
+
+h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin: 0 0 1.5rem;
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.add-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+input {
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: #1a1a20;
+  color: inherit;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: 2px solid #6c5ce7;
+  border-color: transparent;
+}
+
+button {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #6c5ce7;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #5b4cdb;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.task-list {
+  list-style: none;
+  margin: 0 0 1.25rem;
+  padding: 0;
+}
+
+.task-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  background: #1a1a20;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  margin-bottom: 0.4rem;
+  transition: background 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+
+.task-list li.picked {
+  background: #252038;
+  border-color: #6c5ce7;
+  box-shadow: 0 0 0 1px #6c5ce7;
+}
+
+.task-list li.picked span {
+  color: #a29bfe;
+  font-weight: 600;
+}
+
+.remove {
+  padding: 0.15rem 0.5rem;
+  background: transparent;
+  color: #888;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.remove:hover {
+  color: #ff6b6b;
+  background: transparent;
+}
+
+.empty {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0 0 1.25rem;
+}
+
+.pick {
+  width: 100%;
+  padding: 0.85rem;
+  font-size: 1.05rem;
+}
